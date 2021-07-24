@@ -16,6 +16,11 @@ Navigation2 は Galactic を対象としたほうが良い。
 * sensor_msgs/PointCloud to sensor_msgs/PointCloud2 Change
 
 # デモのインストール
-開発版は、[ROSdevDay,2021](https://github.com/SteveMacenski/nav2_rosdevday_2021)を元にしたサンプルパッケージがある。
-[nav2_simple_commander](https://github.com/ros-planning/navigation2/tree/main/nav2_simple_commander)
-> nav2_rosdevday_2021のロボットパッケージは、urdfの設定が異なっており
+[ROSdevDay,2021](https://github.com/SteveMacenski/nav2_rosdevday_2021)を元にしたサンプル 
+[nav2_simple_commander](https://github.com/ros-planning/navigation2/tree/main/nav2_simple_commander)をデモとする。
+> nav2_rosdevday_2021は[NEOBOTIX]（https://docs.neobotix.de/display/R2/ROS+2-Simulation）を参照するが、spawn_entity.py が正しく起動しない。
+
+> [DeclareLaunchArgumentとLaunchConfiguration](https://akirayou.net/wp/2020/ros2-%E3%81%AElaunchconfiguration/)の違いなど
+  Launch Fileの新しい様式を考慮したほうが良い
+
+そのため、nav2_simple_commanderのみ colconで利用する。（navigation2をソースからコンパイルするとき、mainのバージョンが新しいためか、utilでtf2が引用できない）
