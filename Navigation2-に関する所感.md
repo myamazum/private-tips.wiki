@@ -25,6 +25,7 @@ BT treeは、厳密には状態機械ではなく、Behavior Tree というゲ�
 >ステート・マシンは状態の数が増えると膨大な数の状態遷移を定義しなければならず、蜘蛛の巣のように複雑さを増してしまいます。そこで、「ビヘイビア・ツリー（Behavior Tree）」が登場します。
 ![状態機械で記述したAI](https://thinkit.co.jp/sites/default/files/article_node/9_aigrapheditor_with_Credit.png)
 ![BT treeで記述したAI](https://thinkit.co.jp/sites/default/files/article_node/11_Target_with_Credit.png)
+
 >ステート・マシンが循環的なグラフを構成するのに対し、ビヘイビア・ツリーは文字通り「非循環のツリー状」のグラフ、つまり一方向のツリーグラフを構成します。そして、階層的な層を形成しながら末端に向かいます。なお、ここで言う層とは「同じ階層のノードが集まったグループ」です。
 >シークエンスはアクティブ・ノードのみを対象にその層のノードを順番に実行し、プライオリティはアクティブ・ノード内で最も優先度の高いノードを実行します。
 
