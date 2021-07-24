@@ -15,3 +15,8 @@ Garaticから新しく導入された NavigateThroughPoses をスクリプトに
  
 [Foxy to Galactic](https://navigation.ros.org/migration/Foxy.html)
 
+robot_navigator.py で 新しい Action （NavigateThroughPoses and ComputePathThroughPoses）が引用されているため、
+これを古くするとどうなるか試みる。
+
+robot_navigator.py で goThroughPoses(self,poses)とgetPathThroughPoses(self, start, goals) を コメントアウト
+sampleプログラムは起動（ただし、動かない）
