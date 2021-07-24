@@ -2,9 +2,9 @@
 
 [Nav2](https://navigation.ros.org/) より引用
 
-新しく追加された機能
-* Build complicated robot behaviors using behavior trees (Nav2 Behavior Trees and BT Navigator)
-* Follow sequential waypoints (Nav2 Waypoint Follower)
+新しく追加された機能（Galacticで大きく変更された機能を太字で示す。）
+* **Build complicated robot behaviors using behavior trees (Nav2 Behavior Trees and BT Navigator)**
+* **Follow sequential waypoints (Nav2 Waypoint Follower)**
 * Manage the lifecycle and watchdog for the servers (Nav2 Lifecycle Manager)
 
 従来からある機能（Updateについては後述）
