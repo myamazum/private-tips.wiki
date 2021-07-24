@@ -20,3 +20,5 @@ robot_navigator.py で 新しい Action （NavigateThroughPoses and ComputePathT
 
 robot_navigator.py で goThroughPoses(self,poses)とgetPathThroughPoses(self, start, goals) を コメントアウト
 sampleプログラムは起動（ただし、動かない）
+
+何回もやらかすが、tfのmapがいないと文句がでる・・・・・・
