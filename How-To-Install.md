@@ -22,3 +22,6 @@ robot_navigator.py で goThroughPoses(self,poses)とgetPathThroughPoses(self, st
 sampleプログラムは起動（ただし、動かない）
 
 何回もやらかすが、tfのmapがいないと文句がでる・・・・・・
+→ BT tree で goThroughPosesなどの Pluginが使えないことでErrorがでてくる‥
+>[bt_navigator-12] [ERROR] [1627122067.900369294] []: Caught exception in callback for transition 10
+[bt_navigator-12] [ERROR] [1627122067.900394382] []: Original error: Could not load library: libnav2_compute_path_through_poses_action_bt_node.so: cannot open shared object file: No such file or directory
