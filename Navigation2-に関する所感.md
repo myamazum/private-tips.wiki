@@ -21,7 +21,7 @@ smachの開発は closed になり、状態機械の候補として BT tree が�
 >It uses Behavior Trees to make it possible to have more complex state machines and to add in recovery behaviors as additional Action Servers. These behavior trees are configurable XMLs and we provide several starting examples.
 
 BT treeは、厳密には状態機械ではなく、Behavior Tree というゲームのAIを記述するための記法である。
-[引用](https://thinkit.co.jp/article/10012)
+[thinkit, 2016](https://thinkit.co.jp/article/10012)
 >ステート・マシンは状態の数が増えると膨大な数の状態遷移を定義しなければならず、蜘蛛の巣のように複雑さを増してしまいます。そこで、「ビヘイビア・ツリー（Behavior Tree）」が登場します。
 ![状態機械で記述したAI](https://thinkit.co.jp/sites/default/files/article_node/9_aigrapheditor_with_Credit.png)
 ![BT treeで記述したAI](https://thinkit.co.jp/sites/default/files/article_node/11_Target_with_Credit.png)
@@ -33,6 +33,6 @@ BTは、一方向のツリーであり、[Hierarchical Paradigm](https://www.cpp
 
 一方、Reactive Paradigmの特性を残した設計が必要な場合、純粋な状態機械の機能を残している[Smacc](https://smacc.dev/)や[PacML2](https://roscon.ros.org/2019/talks/roscon2019_packml2.pdf)を導入する必要がある。
 Smaccは、ベンチャー起業が開発しているパッケージでソフトウェアは充実しているが、保守の継続性に課題がある。
-PachMLは、ROS-Industrialにおける状態機械のパッケージ候補の一つで開発の進捗は不明である。[引用]（https://github.com/ros-industrial-consortium/bohr_devel）[引用]
+PachMLは、ROS-Industrialにおける状態機械のパッケージ候補の一つで開発の進捗は不明である。[github]（https://github.com/ros-industrial-consortium/bohr_devel）
 
 細かな変更は[ROS to ROS 2 Navigation](https://navigation.ros.org/about/ros1_comparison.html#ros1-comparison)を参照
