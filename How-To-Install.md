@@ -23,4 +23,5 @@ Navigation2 は Galactic を対象としたほうが良い。
 > [DeclareLaunchArgumentとLaunchConfiguration](https://akirayou.net/wp/2020/ros2-%E3%81%AElaunchconfiguration/)の違いなど
   Launch Fileの新しい様式を考慮したほうが良い
 
-そのため、nav2_simple_commanderのみ colconで利用する。（navigation2をソースからコンパイルするとき、mainのバージョンが新しいためか、utilでtf2が引用できない）
+そのため、nav2_simple_commanderのみ colconで利用する。
+（navigation2をソースからコンパイルするとき、mainのバージョンが新しいためか、utilでtf2が引用できない）
