@@ -2,9 +2,7 @@ Welcome to the private-tips wiki!
 
 # 目次
 [[Navigation2 に関する所感]]
-
-# シナリオテストフレームワークの勉強
-[Autoware シナリオフレームワーク](https://tech.tier4.jp/entry/2021/06/17/160000)
+[[シナリオテストフレームワークの勉強]]
 
 # 参考文献
 [MyEnigma](https://myenigma.hatenablog.com/)  
