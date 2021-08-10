@@ -50,6 +50,16 @@ ROS1からの移植はTurtlebot3があるが、ROS2の新機能を試す場合�
 * [Gym pybullet Drones](https://github.com/utiasDSL/gym-pybullet-drones)
 
 # move_base から behavior treeへの変更
+[Move_base](http://wiki.ros.org/ja/navigation)と[BT-tree](https://github.com/ros-planning/navigation2/blob/main/nav2_bt_navigator/README.md)を参照
+
+ROS1 のnavigationは move_baseで 認識（Costmap）と行動（Planner, Recovery）の役割を静的に定めて処理していた。
+行動は、定常処理（Planner）と非定常処理（Recovery）が独立して動作し、2つの切分けは認識（Costmap）で処理している。
+そのため、非定常処理は認識系の初回化あるいは特殊な指令値をControllerに送るなど簡易的な動作しかできなかった。
 
 ![move_base](http://wiki.ros.org/ja/navigation/Tutorials/RobotSetup?action=AttachFile&do=get&target=overview_tf.png) 
-![behavior tree](https://github.com/myamazum/private-tips/blob/main/wiki/images/bt_nav2_simple_commander.png)
+
+Behavior Treeは、定常処理と非定常処理を枝状に分岐させて定義できる。
+推奨される構成を下記に示す。
+![behavior_tree](https://github.com/ros-planning/navigation2/blob/main/nav2_bt_navigator/doc/parallel_w_recovery.png?raw=true)
+
+![BT on Sample Program](https://github.com/myamazum/private-tips/blob/main/wiki/images/bt_nav2_simple_commander.png)
