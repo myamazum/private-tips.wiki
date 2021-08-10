@@ -62,4 +62,6 @@ Behavior Treeは、定常処理と非定常処理を枝状に分岐させて定�
 推奨される構成を下記に示す。
 ![behavior_tree](https://github.com/ros-planning/navigation2/blob/main/nav2_bt_navigator/doc/parallel_w_recovery.png?raw=true)
 
+[[behavior treeについて]]
+
 ![BT on Sample Program](https://github.com/myamazum/private-tips/blob/main/wiki/images/bt_nav2_simple_commander.png)
