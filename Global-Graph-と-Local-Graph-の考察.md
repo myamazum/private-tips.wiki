@@ -23,4 +23,43 @@
 Global Graph はグラフ構造を持つため、fg : E -> V x V となる写像をもち、Gg := (fg, V , E) で表す。
 同様に、Local Graph はグラフ構造を持つため、fl : D -> U x U となる写像をもち、Gl := (fl, U , D) で表す。
 
-次に、
+次に、Global GraphからLocal Graphへの対応を考える。
+以下の議論は、Local Graph のうち行動計画で対象となるノード、エッジを集めた部分グラフの要素、集合を対象とする。
+Local Graphは上記部分グラフと異なる部分グラフを含めてもよいが、上記部分グラフとの積集合をもつ。
+
+1. Local Graph のノードは、Global Graph の ノードに単射する。
+fv : U -> V
+2. Local Graph のエッジは、Global Graph の エッジに単射する。
+fe : D -> E
+
+ここで後述するLocal Graphに対する演算を成立させるため、以下の要請を新たに加える
+
+3. Global Graph の ノードの全体集合Mは、存在する全てのGlobal Graphのノードの和集合族 **∪** Vとする
+M := **∪** V
+4. Local Graph のノードの補集合は、Global Graph の ノードに単射する。すなわち、Local Graph のノードの全体集合Lは、Global Graphのノードと単射である。
+fv : L\U -> V , L -> V
+5. Local Graph のノードの補集合は、Global Graph の ノードに単射する。すなわち、Local Graph のノードの全体集合Lは、Global Graphのノードと単射である。
+fv : L\U -> V , L -> V
+
+
+Global Graphの集合は、集合の代数学が成立する。
+
+A1. 2つのGlobal Graph の ノードの和集合は以下で与えられる。
+V1 ∪ V2 := {v | v ∈ V1 ∨ v ∈ V2}
+A2. 2つのGlobal Graph の ノードの積集合は以下で与えられる。
+V1 ∩ V2 := {v | v ∈ V1 ∧ v ∈ V2}
+A3. 2つのGlobal Graph の ノードの差集合は以下で与えられる。
+V1 \ V2 := {v | v ∈ V1 ∧ v ∉ V2}
+A4. Global Graph の ノードの補集合は以下で与えられる。
+M  \ V1 := {v | v ∉ V1 ∧ v ∈　**∪** V}
+B1. 2つのGlobal Graph の エッジの和集合は以下で与えられる。
+E1 ∪ E2 := {e | e ∈ E1 ∨ v ∈ E2}
+B2. 2つのGlobal Graph の エッジの積集合は以下で与えられる。
+E1 ∩ E2 := {e | e ∈ E1 ∧ v ∈ E2}
+B3. 2つのGlobal Graph の エッジの差集合は以下で与えられる。
+E1 \ E2 := {e | e ∈ E1 ∧ v ∉ E}
+B4. Global Graph の エッジの補集合は以下で与えられる。
+M  \ E1 := {e | e ∉ E1 ∧ v ∈　**∪** E}
+
+一方、Local Graphの集合は、Global Graphに対する単射の要請から
+Global Graph の要素によって Local Graph の演算が成立する。
