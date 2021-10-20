@@ -44,21 +44,21 @@ fv : L\U -> V , L -> V
 
 Global Graphの集合は、集合の代数学が成立する。
 
-A1. 2つのGlobal Graph の ノードの和集合は以下で与えられる。
+6. 2つのGlobal Graph の ノードの和集合は以下で与えられる。
 V1 ∪ V2 := {v | v ∈ V1 ∨ v ∈ V2}
-A2. 2つのGlobal Graph の ノードの積集合は以下で与えられる。
+7. 2つのGlobal Graph の ノードの積集合は以下で与えられる。
 V1 ∩ V2 := {v | v ∈ V1 ∧ v ∈ V2}
-A3. 2つのGlobal Graph の ノードの差集合は以下で与えられる。
+8. 2つのGlobal Graph の ノードの差集合は以下で与えられる。
 V1 \ V2 := {v | v ∈ V1 ∧ v ∉ V2}
-A4. Global Graph の ノードの補集合は以下で与えられる。
+9. Global Graph の ノードの補集合は以下で与えられる。
 M  \ V1 := {v | v ∉ V1 ∧ v ∈　**∪** V}
-B1. 2つのGlobal Graph の エッジの和集合は以下で与えられる。
+10. 2つのGlobal Graph の エッジの和集合は以下で与えられる。
 E1 ∪ E2 := {e | e ∈ E1 ∨ v ∈ E2}
-B2. 2つのGlobal Graph の エッジの積集合は以下で与えられる。
+11. 2つのGlobal Graph の エッジの積集合は以下で与えられる。
 E1 ∩ E2 := {e | e ∈ E1 ∧ v ∈ E2}
-B3. 2つのGlobal Graph の エッジの差集合は以下で与えられる。
+12. 2つのGlobal Graph の エッジの差集合は以下で与えられる。
 E1 \ E2 := {e | e ∈ E1 ∧ v ∉ E}
-B4. Global Graph の エッジの補集合は以下で与えられる。
+13. Global Graph の エッジの補集合は以下で与えられる。
 M  \ E1 := {e | e ∉ E1 ∧ v ∈　**∪** E}
 
 一方、Local Graphの集合は、Global Graphに対する単射の要請から
